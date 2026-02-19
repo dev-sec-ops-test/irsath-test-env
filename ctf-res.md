@@ -1,0 +1,6 @@
+teams https://seela.io/en/battleh4ck/
+https://ctf.krauq.com/0xfun-ctf-2026
+https://ringzer0ctf.com
+https://ctf365.com/
+https://ctf101.org
+ctftime.org
