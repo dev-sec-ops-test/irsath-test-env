@@ -1,0 +1,7 @@
+- Reading a client side js file (secret tokens,hardcoded credentials,xss reflected,stored,)
+- long password lead to ddos attack
+- Account lockout bypass
+- CI/CD pipeline attack (PAT Token)
+- Account take over https://0xsalmon.vercel.app/posts/account-takeover/
+- 
+- 
