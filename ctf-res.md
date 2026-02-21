@@ -8,3 +8,12 @@ https://cyber-security.wiki/docs/application-security/thick-client/checklist/
 https://medium.com/@tushar_rs_/thick-client-penetration-testing-4ce49d0bb39c
 https://bestwing.me/link/
 https://r3kapig.com/
+https://hackingarchivesofindia.com/
+https://www.botconf.eu/
+https://www.labshocksecurity.com/workflow
+https://pentasec.vercel.app/
+https://www.devconf.info/in/#topics
+https://apiradar.live/
+https://github.com/magnologan/awesome-k8s-security
+https://armm.secops-unpacked.ai
+https://www.cybersec-automation.com/blog-posts
